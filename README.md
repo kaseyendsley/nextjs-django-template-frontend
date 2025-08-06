@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js + Django Fullstack Template (Frontend)
+
+This is the **Next.js + TypeScript + TailwindCSS** frontend template for full-stack projects.  
+It is designed to pair with the [Django + Django REST Framework backend template](../nextjs-django-template-backend).
+
+---
+
+## Features
+- Next.js 14+ with **App Router** and **TypeScript**
+- **TailwindCSS** pre-configured for styling
+- **TanStack Query** integrated for API data fetching
+- Example `/health` page that fetches from a backend `/health` endpoint
+
+---
+
+## Requirements
+- [Node.js](https://nodejs.org/) 18+ (recommended)
+- npm (installed with Node)
+
+---
 
 ## Getting Started
 
-First, run the development server:
+1. **Clone the Repo**
+   ```
+   git clone <this-repo-url>
+   cd nextjs-django-template-frontend
+   ```
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+2. **Install Dependencies**
+   ```
+   npm install
+   ```
+
+3. **Run Development Server**
+   ```
+   npm run dev
+   ```
+   Visit [http://localhost:3000](http://localhost:3000) to view the app.
+
+4. **Health Page**
+   - Make sure the backend template is running: [http://127.0.0.1:8000](http://127.0.0.1:8000)
+   - Visit [http://localhost:3000/health](http://localhost:3000/health) to see a live API check.
+
+---
+
+## Project Structure
+```
+src/
+ └─ app/
+      ├─ health/page.tsx    # Fetches /health from backend
+      ├─ layout.tsx         # Root layout wrapped with QueryClientProvider
+      ├─ page.tsx           # Default homepage
+      ├─ globals.css        # Global styles (Tailwind)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Next Steps
+- Add reusable UI components under `src/components/`
+- Add environment variable support for API base URL
+- Add additional pages and API calls as needed
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## License
+This template is free to use and modify for any personal or professional projects.

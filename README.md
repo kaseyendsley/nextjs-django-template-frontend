@@ -1,7 +1,7 @@
 # Next.js + Django Fullstack Template (Frontend)
 
 This is the **Next.js + TypeScript + TailwindCSS** frontend template for full-stack projects.  
-It is designed to pair with the [Django + Django REST Framework backend template](../nextjs-django-template-backend).
+It is designed to pair with the [Django + Django REST Framework backend template](https://github.com/kaseyendsley/nextjs-django-template-backend).
 
 ---
 
